@@ -1,0 +1,44 @@
+name: finpulse
+description: FinPulse - Your finances, one pulse away. By Sachinsirohi.com
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  enough_mail: ^2.1.6
+  intl: ^0.19.0
+  path_provider: ^2.1.2
+  open_file: ^3.3.2
+  permission_handler: ^11.3.0
+  flutter_html: ^3.0.0-beta.2
+  url_launcher: ^6.2.4
+  syncfusion_flutter_pdf: ^24.2.9
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.2
+  path: ^1.9.0
+  flutter_secure_storage: ^9.2.2
+  google_generative_ai: ^0.4.7
+  http: ^1.2.2
+  share_plus: ^10.0.2
+  fl_chart: ^0.69.0
+  flutter_local_notifications: ^18.0.1
+  csv: ^6.0.0
+  pdf: ^3.11.1
+  wakelock_plus: ^1.2.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  flutter_launcher_icons: ^0.14.3
+  flutter_native_splash: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
